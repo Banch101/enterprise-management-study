@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123f38">
+<meta name="description" content="企业管理学·随身复习站：杨善林《企业管理学》第4版 + 8份课堂PPT；214张知识卡、174道分题型练习，每题标注AI出题，支持离线。">
+<title>企业管理学 · 随身复习站</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f6f1e7;--card:#fffdf8;--ink:#172b27;--muted:#64756d;--line:rgba(23,43,39,.12);--forest:#12453f;--deep:#0c342f;--gold:#d7ad63;--gold-deep:#7a551e;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+html{background:#d7d1c3;-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(1000px 620px at 14% 8%,rgba(206,169,92,.16),transparent 62%),linear-gradient(150deg,#0f2925,#193f37 52%,#102924);font-family:var(--sans);color:var(--ink);line-height:1.65}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:22px 20px 48px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;color:#f8f1df;padding:6px 0 18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em;font-size:14px}
+.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px 11px 11px 3px;background:#f7f0df;color:var(--forest);font:800 22px/1 var(--serif)}
+.top small{color:rgba(248,241,223,.55);font-size:10px;letter-spacing:.1em;white-space:nowrap}
+.hero{position:relative;overflow:hidden;padding:56px 42px 38px;border-radius:32px 32px 32px 10px;color:#f8f2e4;background:radial-gradient(500px 320px at 100% 0%,rgba(236,194,111,.29),transparent 68%),linear-gradient(144deg,#0b342e 0%,#164f46 55%,#2b6659 100%);box-shadow:0 24px 44px -26px rgba(0,0,0,.65)}
+.hero::after{content:"管";position:absolute;right:-18px;top:-32px;color:rgba(255,247,227,.06);font:900 250px/1 var(--serif);transform:rotate(7deg);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.eyebrow{display:flex;align-items:center;gap:9px;color:#e8c983;font-size:10.5px;font-weight:800;letter-spacing:.17em;margin:0 0 13px}
+.eyebrow:before{content:"";width:22px;height:1px;background:currentColor}
+h1{margin:0 0 10px;max-width:720px;font:800 clamp(34px,7.5vw,62px)/1.2 var(--serif);letter-spacing:.01em}
+h1 em{font-style:normal;color:#f0d08d}
+.hero .lead{margin:0;max-width:620px;color:rgba(248,242,228,.73);font-size:14px;line-height:1.85}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:14px;text-decoration:none;font-weight:800;font-size:13.5px;border:1px solid transparent;transition:transform .18s ease}
+.btn:active{transform:scale(.98)}
+.btn-primary{color:#2d240f;background:linear-gradient(135deg,#f4d999,#ddb468);box-shadow:0 10px 20px -14px rgba(0,0,0,.8)}
+.btn-ghost{color:#f7efdf;border-color:rgba(247,239,223,.25);background:rgba(255,255,255,.075)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.quick a{color:rgba(248,242,228,.82);font-size:12px;text-decoration:none;border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:7px 13px;background:rgba(255,255,255,.04)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:0;margin-top:28px;padding-top:17px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stat{padding:0 25px;border-left:1px solid rgba(255,255,255,.12)}
+.hero-stat:first-child{padding-left:0;border-left:0}
+.hero-stat strong{display:block;font:700 28px/1.2 var(--serif);color:#f8e4b7}
+.hero-stat span{font-size:10.5px;color:rgba(248,242,228,.55)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:34px 2px 12px;color:#f8f1df}
+.section-head h2{margin:0;font:800 24px/1.3 var(--serif)}
+.section-head span{font-size:11px;color:rgba(248,241,223,.48)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{display:flex;flex-direction:column;padding:21px 21px 17px;border-radius:22px 22px 22px 7px;background:var(--card);color:var(--ink);border:1px solid rgba(255,255,255,.4);box-shadow:0 18px 35px -28px #000}
+.card.wide{grid-column:1/-1}
+.tag{display:inline-flex;align-items:center;gap:5px;width:fit-content;padding:3px 8px;border-radius:999px;font-size:10px;font-weight:800;line-height:1.4;color:var(--gold-deep);background:#f8ebd3}
+.card h3{margin:11px 0 5px;font:800 21px/1.45 var(--serif)}
+.card p{margin:0 0 9px;color:var(--muted);font-size:12.5px;line-height:1.8}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 11px}
+.chip{padding:3px 8px;border-radius:6px;font-size:10px;font-weight:750;background:#eef3ef;color:#31594c}
+.chip.gold{background:#faf0dd;color:#74521a}.chip.blue{background:#eaf0f8;color:#2d5078}
+.card .links{display:flex;flex-wrap:wrap;gap:8px 13px;margin-top:auto;padding-top:3px}
+.card .links a{font-size:12px;font-weight:800;color:var(--forest);text-decoration:none;border-bottom:1px solid #bdcec5;padding-bottom:1px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.step{padding:16px 16px 14px;border:1px solid rgba(255,255,255,.15);border-radius:17px 17px 17px 6px;color:#f8f1df;background:rgba(255,255,255,.045)}
+.step b{display:block;color:#e8c983;font:700 19px/1.3 var(--serif)}
+.step h4{margin:6px 0 4px;font-size:13px}
+.step p{margin:0;color:rgba(248,241,223,.56);font-size:11.5px;line-height:1.75}
+.note{margin:20px 2px 0;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);color:rgba(248,241,223,.53);font-size:11px;line-height:1.8}
+.note b{color:rgba(248,241,223,.8)}
+.foot{margin-top:30px;color:rgba(248,241,223,.38);font-size:10.5px;line-height:1.8;text-align:center}
+@media(max-width:700px){
+ .wrap{padding:15px 14px 38px}.top small{display:none}.hero{padding:36px 22px 25px;border-radius:26px 26px 26px 8px}.hero::after{font-size:180px;right:-26px;top:-10px}
+ h1{font-size:37px}.hero .lead{font-size:12.5px}.btn{padding:0 13px;font-size:12px}.hero-stat{padding:0 15px}.hero-stat strong{font-size:23px}
+ .grid,.steps{grid-template-columns:1fr}.card.wide{grid-column:auto}.top{padding-bottom:12px}.section-head h2{font-size:22px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><span class="mark">管</span> 企业管理学 · 随身复习站</div>
+    <small>杨善林《企业管理学》第4版 · 8 份课堂 PPT</small>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">HFUT · ENTERPRISE MANAGEMENT</p>
+    <h1>把企业管理学，<br><em>装进口袋。</em></h1>
+    <p class="lead">按杨善林《企业管理学》与 8 份课堂 PPT 整理：214 张知识卡片、174 道分题型练习、考前速记。AI 出题逐题标注，断网也能打开。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="./app.html">打开知识小程序 →</a>
+      <a class="btn btn-ghost" href="./app.html#/quiz">直接去刷题</a>
+      <a class="btn btn-ghost" href="./handbook.pdf" target="_blank">知识点手册 PDF</a>
+    </div>
+    <div class="quick">
+      <a href="./app.html#/review">考前速记</a>
+      <a href="./app.html#/practice/kind/judge">判断改错专项</a>
+      <a href="./app.html#/practice/kind/concept">概念解答专项</a>
+      <a href="./app.html#/exam-intel">命题线索与来源</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>8</strong><span>章 · 课程主线</span></div>
+      <div class="hero-stat"><strong>214</strong><span>张 · 知识卡片</span></div>
+      <div class="hero-stat"><strong>174</strong><span>道 · 分题型练习</span></div>
+      <div class="hero-stat"><strong>167</strong><span>道 · AI 出题</span></div>
+    </div>
+  </section>
+
+  <div class="section-head"><h2>一站式入口</h2><span>手机、电脑都能打开</span></div>
+  <section class="grid">
+    <article class="card wide">
+      <span class="tag">主入口 · 可离线</span>
+      <h3>企业管理学 · 知识随身学</h3>
+      <p>八章知识地图 → 知识卡片 → 分题型刷题 → 考前速记。支持搜索、随机抽背、收藏、掌握进度、错题重练和个人统计；学习记录只存在当前设备。</p>
+      <div class="chips"><span class="chip">214 张知识卡</span><span class="chip">174 道练习</span><span class="chip gold">AI 出题 167</span><span class="chip blue">真题引用 7</span><span class="chip">可安装 PWA</span></div>
+      <div class="links"><a href="./app.html">进入小程序 →</a><a href="./app.html#/quiz">打开刷题</a><a href="./app.html#/review">打开速记</a></div>
+    </article>
+
+    <article class="card">
+      <span class="tag">合工大题型</span>
+      <h3>分章分题型练习</h3>
+      <p>按八章整理：判断改错（错题有原因和改正）、单项选择、概念解答、辨析题、计算题。主观题可先写草稿，再看参考答案自评。</p>
+      <div class="chips"><span class="chip">判断 53</span><span class="chip">选择 57</span><span class="chip">概念 32</span><span class="chip">辨析 24</span><span class="chip">计算 8</span></div>
+      <div class="links"><a href="./app.html#/quiz">按题型 / 按章练 →</a><a href="./app.html#/exam-intel">看命题线索</a></div>
+    </article>
+
+    <article class="card">
+      <span class="tag">知识点 PDF · 109 页</span>
+      <h3>企业管理学知识点手册</h3>
+      <p>A4 排版：8 章主线、54 条高频考点、214 张卡片、95 问易混辨析、193 条名词解释。附原始 PPT 页码；Word 版可编辑。</p>
+      <div class="links"><a href="./handbook.pdf" target="_blank">打开 PDF →</a><a href="./handbook.docx">下载 Word</a></div>
+    </article>
+
+    <article class="card">
+      <span class="tag">离线救急</span>
+      <h3>单文件手机版</h3>
+      <p>没网、没流量、想把文件直接发到手机？下载这个 770 KB 的 HTML 单文件，用手机浏览器打开即可；所有卡片和 174 道题都在里面。</p>
+      <div class="links"><a href="./app.html" download="企业管理学知识随身学_手机版.html">下载单文件 →</a><a href="./app.html#/about">使用说明</a></div>
+    </article>
+  </section>
+
+  <div class="section-head"><h2>怎么用</h2><span>30 秒上手</span></div>
+  <section class="steps">
+    <div class="step"><b>01</b><h4>先打开小程序</h4><p>点上面的“打开知识小程序”。手机浏览器菜单里选“添加到主屏幕”，下次可像 App 一样打开。</p></div>
+    <div class="step"><b>02</b><h4>过卡片，再刷题</h4><p>先看每章主线和知识卡，再按“判断改错 → 选择 → 概念 → 辨析 → 计算”逐项练。</p></div>
+    <div class="step"><b>03</b><h4>错题回炉</h4><p>选择题/判断题自动判分；概念、辨析、计算先自写再看答案自评。错题会自动进错题本。</p></div>
+  </section>
+
+  <p class="note"><b>标注与来源：</b>题库中 <b>167 道 AI 出题</b>是依据 8 份课堂 PPT 原创或仿编，每题带明确标识，<b>不是往年原题</b>；另有 <b>7 道“真题引用”</b>是公开资料里的同校同课程考研真题回忆版（非官方本科期末原卷），可在小程序“命题线索”页查看来源与可信度。知识点以杨善林主编《企业管理学》（第4版，高等教育出版社，ISBN 9787040526851）及课堂 PPT 为准；若与老师最新口径冲突，以课堂为准。</p>
+  <p class="foot">企业管理学 · 随身复习站　|　静态站点，无登录、无广告、无跟踪　|　v2.0</p>
+</div>
+</body>
+</html>
